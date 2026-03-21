@@ -1,0 +1,23 @@
+# Data (too large for GitHub)
+data/raw/
+data/processed/
+
+# Model binaries (too large)
+models/*.joblib
+models/*.npy
+
+# Report (separate repo)
+report/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store

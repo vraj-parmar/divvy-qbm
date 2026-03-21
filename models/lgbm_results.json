@@ -1,0 +1,59 @@
+{
+  "val_cutoff": "[(2025-11-30 23:00:00.strict_cast(Datetime(Microseconds, None))) - (56d.alias(\"duration\"))]",
+  "best_params": {
+    "objective": "regression_l1",
+    "max_depth": -1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_samples": 50,
+    "verbosity": -1,
+    "seed": 42,
+    "num_threads": -1,
+    "learning_rate": 0.05,
+    "num_leaves": 127
+  },
+  "n_estimators": 1345,
+  "short_mae": 1.0241,
+  "short_rmse": 2.0277,
+  "short_mape": 41.17,
+  "short_peak_mae": 1.2111,
+  "medium_mae": 1.0343,
+  "medium_rmse": 2.04,
+  "tune_results": [
+    {
+      "learning_rate": 0.1,
+      "num_leaves": 63,
+      "best_iter": 1218,
+      "dev_mae": 1.2708224155869599
+    },
+    {
+      "learning_rate": 0.1,
+      "num_leaves": 127,
+      "best_iter": 541,
+      "dev_mae": 1.263771360003641
+    },
+    {
+      "learning_rate": 0.05,
+      "num_leaves": 127,
+      "best_iter": 1223,
+      "dev_mae": 1.2614010186204667
+    }
+  ],
+  "top5_features": [
+    "rolling_mean_24h",
+    "rolling_mean_3h",
+    "rolling_mean_12h",
+    "lag_168h",
+    "hour_cos"
+  ],
+  "worst_bias_h": 23,
+  "worst_bias_val": -0.433,
+  "cluster_maes": {
+    "-1": 0.4736,
+    "0": 0.5234,
+    "1": 1.1087,
+    "2": 0.4392,
+    "3": 2.7344,
+    "4": 1.7754
+  }
+}

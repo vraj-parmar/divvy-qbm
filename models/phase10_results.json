@@ -1,0 +1,104 @@
+{
+  "validation_rows": 339748,
+  "val_volatile_rows": 29935,
+  "val_stable_rows": 309813,
+  "t_surge": 1.2632,
+  "station_level": {
+    "Persistence": {
+      "mae": 1.7662,
+      "rmse": 3.0598,
+      "peak_mae": 1.9352,
+      "stable_mae": 1.6013,
+      "volatile_mae": 3.4729,
+      "skewness": 0.1806,
+      "p95_abs_err": 5.0
+    },
+    "QBM v1": {
+      "mae": 1.2163,
+      "rmse": 2.0638,
+      "peak_mae": 1.3893,
+      "stable_mae": 1.0677,
+      "volatile_mae": 2.754,
+      "skewness": -7.3436,
+      "p95_abs_err": 3.6679
+    },
+    "QBM v2": {
+      "mae": 1.195,
+      "rmse": 2.2068,
+      "peak_mae": 1.3827,
+      "stable_mae": 1.0445,
+      "volatile_mae": 2.7526,
+      "skewness": -5.4773,
+      "p95_abs_err": 3.6607
+    },
+    "QBM v3": {
+      "mae": 1.2287,
+      "rmse": 2.2196,
+      "peak_mae": 1.4321,
+      "stable_mae": 1.0421,
+      "volatile_mae": 3.1596,
+      "skewness": -2.1776,
+      "p95_abs_err": 3.8231
+    },
+    "LightGBM": {
+      "mae": 1.0241,
+      "rmse": 2.0277,
+      "peak_mae": 1.2111,
+      "stable_mae": 0.8856,
+      "volatile_mae": 2.4575,
+      "skewness": -9.813,
+      "p95_abs_err": 3.629
+    }
+  },
+  "cluster_level_overall_mae": {
+    "Persistence": 47.4788,
+    "QBM v2": 18.5207,
+    "LightGBM": 20.1338
+  },
+  "network_level_mae": {
+    "Persistence": 207.1011,
+    "QBM v2": 79.4729,
+    "LightGBM": 84.5709
+  },
+  "backtesting_mae": {
+    "Persistence": [
+      2.1151,
+      1.7097,
+      1.6323,
+      1.4603
+    ],
+    "QBM v1": [
+      1.4349,
+      1.1973,
+      1.1275,
+      1.0067
+    ],
+    "QBM v2": [
+      1.4325,
+      1.1703,
+      1.1058,
+      0.9641
+    ],
+    "QBM v3": [
+      1.4497,
+      1.202,
+      1.1475,
+      1.0167
+    ],
+    "LightGBM": [
+      1.2629,
+      1.0111,
+      0.9299,
+      0.7799
+    ]
+  },
+  "backtesting_window_labels": [
+    "W1 (05 Oct to 19 Oct)",
+    "W2 (19 Oct to 02 Nov)",
+    "W3 (02 Nov to 16 Nov)",
+    "W4 (16 Nov to 30 Nov)"
+  ],
+  "qbm_v2_gap_vs_lgbm_mae": 0.1709,
+  "qbm_v2_gap_pct": 16.69,
+  "persist_gap_vs_lgbm_mae": 0.7422
+}

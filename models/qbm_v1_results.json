@@ -1,0 +1,48 @@
+{
+  "version": "v1",
+  "k": 50,
+  "sigma": 1.0,
+  "algorithm": "ball_tree",
+  "context_features": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "temp_c",
+    "precip_mm",
+    "lag_1h",
+    "lag_24h",
+    "lag_168h"
+  ],
+  "mae": 1.2163,
+  "rmse": 2.0638,
+  "mape": 64.85,
+  "peak_mae": 1.3893,
+  "mae_gap_vs_lgbm": 0.1922,
+  "rmse_gap_vs_lgbm": 0.0361,
+  "peak_gap_vs_lgbm": 0.1782,
+  "cluster_maes": {
+    "-1": 0.7477,
+    "0": 0.7812,
+    "1": 1.2757,
+    "2": 0.6859,
+    "3": 2.8577,
+    "4": 1.8933
+  },
+  "bucket_maes": {
+    "Rush (h07-09, h16-19)": 1.3893,
+    "Off-peak (h10-15)": 1.2607,
+    "Overnight (h00-06, h20-23)": 0.8529
+  },
+  "failure_stations": [
+    "CHI01747",
+    "13011",
+    "CHI00374"
+  ],
+  "diagnosed_failure_modes": [
+    "Peak smoothing: averaging k=50 neighbours smooths demand spikes at high-volume stations",
+    "Wrong station type: unweighted Euclidean distance retrieves neighbours across cluster types",
+    "Wrong magnitude: lag scale mismatch between query and retrieved neighbours"
+  ]
+}

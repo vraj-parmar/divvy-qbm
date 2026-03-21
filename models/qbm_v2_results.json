@@ -1,0 +1,73 @@
+{
+  "version": "v2",
+  "k": 50,
+  "sigma": 1.0,
+  "algorithm": "brute",
+  "context_features": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "temp_c",
+    "precip_mm",
+    "lag_1h",
+    "lag_24h",
+    "lag_168h",
+    "rolling_mean_24h",
+    "rolling_mean_3h",
+    "rolling_mean_12h"
+  ],
+  "use_cluster_ohe": true,
+  "cluster_weight": 3.0,
+  "feature_weights": {
+    "rolling_mean_24h": 3.0,
+    "rolling_mean_3h": 3.0,
+    "rolling_mean_12h": 3.0,
+    "lag_168h": 3.0,
+    "hour_cos": 3.0,
+    "lag_1h": 1.5,
+    "lag_24h": 1.5,
+    "hour_sin": 1.5,
+    "is_weekend": 1.5,
+    "temp_c": 1.5,
+    "dow_sin": 1.0,
+    "dow_cos": 1.0,
+    "precip_mm": 1.0
+  },
+  "mae": 1.195,
+  "rmse": 2.2068,
+  "mape": 61.03,
+  "peak_mae": 1.3827,
+  "mae_gap_vs_lgbm": 0.1709,
+  "rmse_gap_vs_lgbm": 0.1791,
+  "peak_gap_vs_lgbm": 0.1716,
+  "mae_improvement_vs_v1": 0.0213,
+  "cluster_maes": {
+    "-1": 0.5854,
+    "0": 0.6561,
+    "1": 1.2627,
+    "2": 0.5452,
+    "3": 3.4895,
+    "4": 2.032
+  },
+  "ablation": {
+    "v2_no_weighting": {
+      "mae": 1.2491,
+      "peak_mae": 1.407
+    },
+    "v2_weighting_only": {
+      "mae": 1.1993,
+      "peak_mae": 1.3892
+    },
+    "v2_full": {
+      "mae": 1.195,
+      "peak_mae": 1.3827
+    }
+  },
+  "v1_mae_for_reference": 1.2163,
+  "diagnosed_remaining_failures": [
+    "Peak smoothing persists: fixed k=50 still averages across volatile and stable hours equally",
+    "Phase 9 will address this with adaptive neighbourhood size based on surge_index"
+  ]
+}
