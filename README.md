@@ -103,10 +103,11 @@ divvy-qbm/
 │   ├── 08_qbm_v2.ipynb              feature weighting and cluster OHE, ablation study
 │   ├── 09_qbm_v3.ipynb              adaptive neighbourhood sizing (documented failure)
 │   ├── 10_evaluation.ipynb          final comparison, backtesting, residual analysis
-│   └── 11_inference_benchmark.ipynb latency, throughput, and cKDTree backend
+│   ├── 11_inference_benchmark.ipynb latency, throughput, and cKDTree backend
+│   └── 12_sensitivity.ipynb         k/sigma grid and feature weight tier sensitivity
 ├── src/
 │   └── models/
-│       └── qbm.py                   QBM class hierarchy: QBMv1, QBMv2, QBMv3
+│       └── qbm.py                   QBM class hierarchy: QueryBasedModel → QBMv2 → QBMv3
 ├── tests/
 │   └── test_qbm.py                  unit tests (100% coverage)
 ├── figures/                         all phase output plots, phases 1 to 11
