@@ -57,8 +57,7 @@ This project uses two publicly available data sources:
 
 ## Reproducing the Results
 
-> **Pre-processed data and model artefacts** (the `data/processed/` and `models/` directories) are available on OneDrive for direct download, bypassing steps 2–3 if you only want to inspect results:
-> [OneDrive — data & models](https://emckclac-my.sharepoint.com/:f:/g/personal/k22001424_kcl_ac_uk/IgBKmMMn2GjOSaLMsO-ToW3YAa8W3y2LxsKZLsaC8R61OGk?e=I94uD1)
+The raw data is not included in this repository. Both sources are public and linked below; the notebooks regenerate every processed file and model from them.
 
 ### 1. Install dependencies
 
